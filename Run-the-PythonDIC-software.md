@@ -3,8 +3,8 @@
 
 ### **Verify that required libraries are installed in Anaconda**  
 * Open Anaconda Navigator and go to *Environments* tab
-* Look for **matplotlib**, **numpy** and **pyside** in the installed libraries list
-* If one is missing (*pyside* should be missing), go to non-installed libraries list and install it 
+* Look for **matplotlib**, **numpy** and **pyside** in the installed libraries
+* If one is missing (*pyside* should be missing), go to non-installed libraries and install it 
 
 ### **Download & Extract opencv library**  
 * <http://opencv.org/downloads.html> to download
