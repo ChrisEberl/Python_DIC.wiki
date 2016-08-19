@@ -1,5 +1,3 @@
-# Run the PythonDIC software  
-***
 ### **Download & Install Anaconda for Python 2.7 (64 Bits)**  
 * <https://www.continuum.io/downloads>
 
