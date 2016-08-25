@@ -14,10 +14,6 @@
 * **From:** `YourExtractedOpenCvFolder/build/python/2.7/x64/`
 * **To:** `YourAnacondaFolder/Lib/site-packages/`
 
-### **Change compatibility options for pythonw.exe**  
-* Right-click > Properties on: `YourAnacondaFolder/pythonw.exe`
-* Go to Compatibility tab and check "*Run this program as an administrator*”
-
 ### **Start DIC.py from Python_DIC**  
 * Right-click on: *`DIC.py` > Open with*
 * Chose pythonw.exe in `YourAnacondaFolder` as default program
