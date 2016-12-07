@@ -1,19 +1,9 @@
-### **Download & Install Anaconda for Python 2.7 (64 Bits)**  
-* <https://www.continuum.io/downloads>
+### **December 2016 update**  
+A documentation is now available and details the processus of installation.
 
-### **Verify that required libraries are installed in Anaconda**  
-* Open Anaconda Navigator and go to *Environments* tab
-* Look for **matplotlib**, **numpy** and **pyside** in the installed libraries
-* If one is missing (*pyside* should be missing), go to non-installed libraries and install it 
-
-### **Download & Extract opencv library**  
-* <http://opencv.org/downloads.html> to download
-* Extract the downloaded file (Auto-extracting .exe archive)
-
-### **Copy the cv2.pyd file**  
-* **From:** `YourExtractedOpenCvFolder/build/python/2.7/x64/`
-* **To:** `YourAnacondaFolder/Lib/site-packages/`
-
-### **Start DIC.py from Python_DIC**  
-* Right-click on: *`DIC.py` > Open with*
-* Chose pythonw.exe in `YourAnacondaFolder` as default program
+For those who are familiar with Python and already have a Python 3.4 environment (or superior), you'll need the following libraries to run the software:
+- opencv3
+- matplotlib
+- numpy
+- scipy
+- pandas
